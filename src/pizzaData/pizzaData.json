@@ -1,0 +1,60 @@
+{
+    "pizzas": [
+        {
+            "id": 1,
+            "img": "../../public/menuImg/pizzas/pizza1.svg",
+            "title": "Italian",
+            "description": "Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...",
+            "price": 8.35
+        },
+        {
+            "id": 2,
+            "img": "../../public/menuImg/pizzas/pizza2.svg",
+            "title": "Venecia",
+            "description": "Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...",
+            "price": 7.35
+        },
+        {
+            "id": 3,
+            "img": "../../public/menuImg/pizzas/pizza3.svg",
+            "title": "Meat",
+            "description": "Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...",
+            "price": 9.35
+        },
+        {
+            "id": 4,
+            "img": "../../public/menuImg/pizzas/pizza4.svg",
+            "title": "Cheese",
+            "description": "Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...",
+            "price": 8.35
+        },
+        {
+            "id": 5,
+            "img": "../../public/menuImg/pizzas/pizza5.svg",
+            "title": "Argentina",
+            "description": "Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...",
+            "price": 8.35
+        },
+        {
+            "id": 6,
+            "img": "../../public/menuImg/pizzas/pizza6.svg",
+            "title": "Gribnaya",
+            "description": "Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...",
+            "price": 6.35
+        },
+        {
+            "id": 7,
+            "img": "../../public/menuImg/pizzas/pizza7.svg",
+            "title": "Tomato",
+            "description": "Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...",
+            "price": 7.35
+        },
+        {
+            "id": 8,
+            "img": "../../public/menuImg/pizzas/pizza1.svg",
+            "title": "Italian x2",
+            "description": "Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...",
+            "price": 8.35
+        }
+    ]
+}
